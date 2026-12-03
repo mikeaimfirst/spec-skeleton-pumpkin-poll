@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="capeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0000"/>
+      <stop offset="100%" stop-color="#0d0d2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#0d0d1a"/>
+  <!-- circuit lines on background -->
+  <line x1="50" y1="50" x2="150" y2="50" stroke="#00e5ff" stroke-width="1" opacity="0.3"/>
+  <line x1="150" y1="50" x2="150" y2="80" stroke="#00e5ff" stroke-width="1" opacity="0.3"/>
+  <line x1="250" y1="80" x2="350" y2="80" stroke="#00e5ff" stroke-width="1" opacity="0.3"/>
+  <circle cx="150" cy="50" r="3" fill="#00e5ff" opacity="0.5"/>
+  <circle cx="350" cy="80" r="3" fill="#00e5ff" opacity="0.5"/>
+  <!-- cape -->
+  <path d="M150 155 Q110 210 100 265 L300 265 Q290 210 250 155 Z" fill="url(#capeGrad)"/>
+  <!-- circuit on cape -->
+  <line x1="160" y1="180" x2="200" y2="180" stroke="#00e5ff" stroke-width="1.5" opacity="0.4"/>
+  <line x1="200" y1="180" x2="200" y2="200" stroke="#00e5ff" stroke-width="1.5" opacity="0.4"/>
+  <line x1="200" y1="200" x2="240" y2="200" stroke="#00e5ff" stroke-width="1.5" opacity="0.4"/>
+  <!-- body turtleneck -->
+  <rect x="160" y="150" width="80" height="80" rx="4" fill="#1a1a2e"/>
+  <!-- head -->
+  <ellipse cx="200" cy="118" rx="42" ry="46" fill="#c5cae9"/>
+  <!-- cyber eye implant left -->
+  <ellipse cx="183" cy="112" rx="12" ry="10" fill="#1a1a2e"/>
+  <circle cx="183" cy="112" r="6" fill="#00e5ff" opacity="0.9"/>
+  <circle cx="183" cy="112" r="3" fill="white"/>
+  <line x1="171" y1="112" x2="162" y2="112" stroke="#00e5ff" stroke-width="1.5" opacity="0.7"/>
+  <!-- normal eye right -->
+  <ellipse cx="217" cy="112" rx="10" ry="10" fill="#1a1a2e"/>
+  <circle cx="217" cy="112" r="5" fill="#c62828"/>
+  <!-- fangs -->
+  <path d="M188 142 L184 155 L192 150 Z" fill="white"/>
+  <path d="M212 142 L208 150 L216 155 Z" fill="white"/>
+  <!-- mouth -->
+  <path d="M183 140 Q200 150 217 140" stroke="#b71c1c" stroke-width="2" fill="none"/>
+  <!-- cyber headpiece -->
+  <path d="M165 90 L200 72 L235 90" stroke="#00e5ff" stroke-width="3" fill="none"/>
+  <circle cx="200" cy="72" r="6" fill="#00e5ff"/>
+  <circle cx="165" cy="90" r="4" fill="#00e5ff" opacity="0.7"/>
+  <circle cx="235" cy="90" r="4" fill="#00e5ff" opacity="0.7"/>
+  <!-- label -->
+  <text x="200" y="287" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#80cbc4">Cyber Vampire</text>
+</svg>

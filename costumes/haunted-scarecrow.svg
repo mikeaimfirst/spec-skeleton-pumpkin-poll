@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#fff8e1"/>
+  <!-- cross post -->
+  <rect x="195" y="40" width="10" height="220" fill="#8d6e63"/>
+  <rect x="140" y="85" width="120" height="10" fill="#8d6e63"/>
+  <!-- body: straw-stuffed shirt -->
+  <rect x="155" y="95" width="90" height="90" rx="6" fill="#ff8f00"/>
+  <!-- straw tufts -->
+  <line x1="156" y1="140" x2="140" y2="155" stroke="#fdd835" stroke-width="4"/>
+  <line x1="156" y1="148" x2="137" y2="160" stroke="#fdd835" stroke-width="4"/>
+  <line x1="244" y1="140" x2="260" y2="155" stroke="#fdd835" stroke-width="4"/>
+  <line x1="244" y1="148" x2="263" y2="160" stroke="#fdd835" stroke-width="4"/>
+  <!-- head: burlap sack -->
+  <ellipse cx="200" cy="68" rx="38" ry="40" fill="#d7ccc8"/>
+  <!-- x eyes -->
+  <line x1="183" y1="57" x2="191" y2="65" stroke="#4e342e" stroke-width="3"/>
+  <line x1="191" y1="57" x2="183" y2="65" stroke="#4e342e" stroke-width="3"/>
+  <line x1="209" y1="57" x2="217" y2="65" stroke="#4e342e" stroke-width="3"/>
+  <line x1="217" y1="57" x2="209" y2="65" stroke="#4e342e" stroke-width="3"/>
+  <!-- creepy stitched mouth -->
+  <path d="M182 80 Q200 90 218 80" stroke="#4e342e" stroke-width="2.5" fill="none" stroke-dasharray="4,3"/>
+  <!-- hat -->
+  <rect x="170" y="30" width="60" height="10" rx="3" fill="#37474f"/>
+  <rect x="180" y="10" width="40" height="22" rx="3" fill="#37474f"/>
+  <!-- label -->
+  <text x="200" y="285" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4e342e">Haunted Scarecrow</text>
+</svg>

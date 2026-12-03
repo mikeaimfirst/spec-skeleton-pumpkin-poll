@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#e8f5e9"/>
+  <!-- body: grey suit -->
+  <rect x="145" y="150" width="110" height="100" rx="8" fill="#78909c"/>
+  <!-- tie -->
+  <polygon points="200,155 192,200 200,210 208,200" fill="#b71c1c"/>
+  <!-- head -->
+  <ellipse cx="200" cy="120" rx="50" ry="55" fill="#a5d6a7"/>
+  <!-- zombie eyes -->
+  <circle cx="182" cy="112" r="10" fill="white"/>
+  <circle cx="218" cy="112" r="10" fill="white"/>
+  <circle cx="184" cy="114" r="5" fill="#c62828"/>
+  <circle cx="220" cy="114" r="5" fill="#c62828"/>
+  <!-- stitched mouth -->
+  <path d="M182 138 Q200 148 218 138" stroke="#2e7d32" stroke-width="3" fill="none" stroke-dasharray="6,4"/>
+  <!-- briefcase -->
+  <rect x="255" y="180" width="50" height="38" rx="4" fill="#5d4037"/>
+  <rect x="268" y="173" width="24" height="10" rx="3" fill="none" stroke="#5d4037" stroke-width="3"/>
+  <!-- spreadsheet paper -->
+  <rect x="260" y="186" width="40" height="26" rx="2" fill="white" opacity="0.8"/>
+  <line x1="265" y1="192" x2="295" y2="192" stroke="#78909c" stroke-width="2"/>
+  <line x1="265" y1="198" x2="295" y2="198" stroke="#78909c" stroke-width="2"/>
+  <line x1="265" y1="204" x2="285" y2="204" stroke="#78909c" stroke-width="2"/>
+  <!-- label -->
+  <text x="200" y="285" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#37474f">Zombie Accountant</text>
+</svg>
